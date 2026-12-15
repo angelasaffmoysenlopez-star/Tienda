@@ -10,7 +10,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = os.environ.get(
     'SECRET_KEY',
-    'django-insecure-w31#6ddo*iwexpi4zd9r#7&b&_ll2obfr&-8t$1w&l+sjdtbl0'
+    'clave-local-solo-para-desarrollo'
 )
 
 DEBUG = 'RENDER' not in os.environ
@@ -19,7 +19,7 @@ DEBUG = 'RENDER' not in os.environ
 ALLOWED_HOSTS = [
     '127.0.0.1',
     'localhost',
-    'Tienda.onrender.com',
+    'Tienda-1.onrender.com',
 ]
 
 RENDER_EXTERNAL_HOSTNAME = os.environ.get(
@@ -28,7 +28,6 @@ RENDER_EXTERNAL_HOSTNAME = os.environ.get(
 
 if RENDER_EXTERNAL_HOSTNAME:
     ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
-
 
 # Application definition
 
